@@ -7,7 +7,7 @@ print(f" result of construction: {squares_1}")  # Print the result.
 
 # Or we use list comprehension as follows:
 squares_2: list[int] = [j ** 2 for j in range(11)]
-print(f"result of comprehension: {squares_1}")  # Print the result.
+print(f"result of comprehension: {squares_2}")  # Print the result.
 
 # A very simple example of how to use `if` in list comprehension.
 even_numbers: list[int] = [k for k in range(10) if k % 2 == 0]
