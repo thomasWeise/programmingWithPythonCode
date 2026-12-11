@@ -38,9 +38,9 @@ class Circle(Shape):
 
     def area(self) -> int | float:
         """
-        Get the area of this cirlce.
+        Get the area of this circle.
 
-        :return: the area of this cirlce
+        :return: the area of this circle
 
         >>> Circle(Point(3, 4), 10).area()
         314.1592653589793
@@ -49,9 +49,9 @@ class Circle(Shape):
 
     def perimeter(self) -> int | float:
         """
-        Get the perimeter of this cirlce.
+        Get the perimeter of this circle.
 
-        :return: the perimeter of this cirlce
+        :return: the perimeter of this circle
 
         >>> Circle(Point(4, 1), 5).perimeter()
         31.41592653589793

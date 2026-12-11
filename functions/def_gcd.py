@@ -1,4 +1,4 @@
-"""Euclidian Algorithm for the Greatest Common Divisor as a function."""
+"""Euclidean Algorithm for the Greatest Common Divisor as a function."""
 
 from math import gcd as math_gcd  # Use math's gcd under name `math_gcd`
 

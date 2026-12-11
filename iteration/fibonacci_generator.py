@@ -1,4 +1,4 @@
-"""A generator functions iterating over the Fibonacci Sequence."""
+"""A generator function iterating over the Fibonacci Sequence."""
 
 from typing import Generator  # The type hint for generators.
 

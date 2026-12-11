@@ -8,7 +8,7 @@ p3: Point = Point(3, 5)  # Create a third point, which equals the first.
 
 print(f" {str(p1) = }")  # a short string representation of p1
 print(f"     p1  =  {p1!s}")  # (almost) the same as the above
-print(f"{repr(p1) = }")  # sa representation for programmers
+print(f"{repr(p1) = }")  # a representation for programmers
 print(f"     p1  =  {p1!r}")  # (almost) the same as the above
 
 print(f"{(p1 is p2) = }")  # False, p1 and p2 are different objects
