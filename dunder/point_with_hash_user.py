@@ -11,7 +11,7 @@ print(f"{(p1 == p2) = }")  # False, since p1 is really != p2
 print(f"{(p1 == p3) = }")  # True, since p1 equals p3
 
 points: set[Point] = {p1, p2, p3}  # This set will contain 2 points.
-print(f"{points = }")  # The set of two points, because p1 == p2.
+print(f"{points = }")  # The set of two points, because p1 == p3.
 print(f"{p1 in points = }")  # True
 print(f"{p2 in points = }")  # True
 print(f"{p3 in points = }")  # True

@@ -14,7 +14,7 @@ def fibonacci() -> Generator[int]:
 
 for a in fibonacci():  # Loop over the generated sequence.
     print(a)  # Print the sequence element.
-    if a > 30:  # If a > 300, then
+    if a > 30:  # If a > 30, then
         break    # we stop the iteration.
 
 # list(fibonacci()) <-- This would fail!!

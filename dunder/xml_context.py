@@ -4,7 +4,8 @@
 from typing import Any, Callable, Final, Literal, Self
 
 #: An internal mapping for escaping reserved XML characters.
-_ESC: Final = str.maketrans({"<": "&#38;", ">": "&#62;", "'": "&#39;"})
+_ESC: Final = str.maketrans({"&": "&amp;", "<": "&lt;", ">": "&gt;",
+                             '"': "&quot;", "'": "&apos;"})
 
 
 class Element:

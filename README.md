@@ -14,7 +14,11 @@ Here we provide all the example programs and codes for our book "[Programming wi
 8. [Iteration](../..tree/main/iteration)
 9. [Classes](../..tree/main/classes)
 10. [Packages](../..tree/main/packages)
-11. [Scripts](../..tree/main/_scripts_)
+11. [Scripts](../../tree/main/_scripts_)
+12. [Simple Datatypes](../../tree/main/simple_datatypes)
+13. [Dunder Methods](../../tree/main/dunder)
+14. [Syntax](../../tree/main/syntax)
+15. [Questions](../../tree/main/questions)
 
 ## 2. License
 Copyright (C) 2024-2026 Thomas Weise (汤卫思教授)

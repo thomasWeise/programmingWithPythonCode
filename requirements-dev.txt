@@ -1,5 +1,8 @@
 #
-# All Dependencies used for Building the Project `programmingWithPythonCode`
+# Static analysis tools pinned for programmingWithPythonCode`
+#
+# `pytest`, `pytest-timeout`, `flake8-pie`, and `dlint` are installed
+# on demand by the scripts but are absent from this file.
 #
 
 # These are static analysis tools.

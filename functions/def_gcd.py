@@ -12,7 +12,7 @@ def gcd(a: int, b: int) -> int:  # 2 `int` parameters and `int` result
     :return: the greatest common divisor of `a` and `b`
     """
     while b != 0:  # Repeat in a loop until `b == 0`.
-        a, b = b, a % b  # the same as `t = b`; `b = a % b`; `b = t`.
+        a, b = b, a % b  # the same as `t = b`; `b = a % b`; `a = t`.
     return a  # If `b` becomes `0`, then the gcd is in `a`.
 
 

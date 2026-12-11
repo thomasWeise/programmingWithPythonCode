@@ -10,9 +10,9 @@ print(f"the values are: {list(num_str.values())}")  # print the values
 print(f"the items are: {list(num_str.items())}")  # the key-value pairs
 
 num_str[5] = "fivv"  # insert (or update) the value of a key
-print(f"after adding key 1 num_str is now {num_str}")
+print(f"after adding key 5 num_str is now {num_str}")
 num_str[5] = "five"  # update the value of a key
-print(f"after updating key 1 num_str is now {num_str}")
+print(f"after updating key 5 num_str is now {num_str}")
 
 del num_str[4]  # delete a key
 print(f"after deleting key 4 num_str is now {num_str}")

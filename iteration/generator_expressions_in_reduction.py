@@ -5,10 +5,10 @@ from math import sin
 sum_of_squares: int = sum(j ** 2 for j in range(1_000_000))
 print(f"sum of squares for j in 0..999'999: {sum_of_squares}")
 
-largest: float = max(sin(k) for k in range(-100, 100))
+largest: float = max(sin(k) for k in range(-99, 100))
 print(f" largest sin(k) for k in -99..99:  {largest}")
 
-smallest: float = min(sin(m) for m in range(-100, 100))
+smallest: float = min(sin(m) for m in range(-99, 100))
 print(f"smallest sin(m) for m in -99..99: {smallest}")
 
 words: list[str] = ["hello", "how", "are", "you"]

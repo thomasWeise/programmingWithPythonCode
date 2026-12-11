@@ -9,7 +9,7 @@ def sqrt(number: float) -> float:
     Compute the square root of a given `number`.
 
     :param number: The number to compute the square root of.
-    :return: A value `v` such that `v * v == number`.
+    :return: A value `v` such that `v * v` is approximately `number`.
     :raises ArithmeticError: if `number` is not finite or less than 0.0
     """
     if (not isfinite(number)) or (number < 0.0):  # raise error

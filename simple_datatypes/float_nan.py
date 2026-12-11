@@ -3,7 +3,7 @@ inf - 1      # infinity - 1 is still infinity
 inf - 1e300  # infinity - big number is still infinity
 inf - inf    # infinity - infinity is undefined == nan
 inf / 1e300  # infinity / big number is still infinity
-inf / inf    # infinity / infinity is still infinity
+inf / inf    # infinity / infinity is undefined and becomes nan
 0 * inf      # 0 * infinity is undefined == nan
 
 from math import nan
